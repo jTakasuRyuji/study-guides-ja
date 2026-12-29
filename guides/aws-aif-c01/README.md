@@ -1,5 +1,19 @@
 # AWS AIF-C01 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全65問（採点50問＋非採点15問） |
+| 試験時間 | 90分 |
+| 合格ライン | 700 / 1,000点（100〜1,000点スケール） |
+| 安全ボーダー | 推定：750点以上（公式合格ライン700点＋50点＝満点1,000点の5%分の余裕を上乗せした目安。公式基準ではなく、換算スコアのため正答率への単純換算はできない） |
+| 資格更新条件 | 有効期間3年。有効期間内に最新版の本試験、またはAWS Certified Machine Learning Engineer - Associateに合格すると3年更新 |
+| リテイクポリシー | 不合格後は14暦日の待機期間が必要。受験回数に上限はないが、毎回全額の受験料が必要。合格後は同一試験を2年間再受験できない（新しい試験ガイド・シリーズコードの新版は受験可） |
+
+出典：https://aws.amazon.com/certification/certified-ai-practitioner/、https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html、https://aws.amazon.com/certification/recertification/、https://aws.amazon.com/certification/faqs（確認日：2026-12-29）
+
 > [!TIP]
 > **CBT 模擬試験シミュレーター（GitHub Pages）**: ブラウザからそのまま本試験モード・タイムアタックモード（5分/10分/15分）・学習モードを体験できます。  
 > 👉 **[AWS AIF-C01 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-aif-c01/)**

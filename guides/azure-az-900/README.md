@@ -1,5 +1,19 @@
 # Azure AZ-900 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全40〜60問程度（採点問題＋非採点問題。内訳・非採点問題数は公式未公表。Microsoft公式は「ほとんどの認定試験は通常40〜60問で、試験により変動する」とし、「一部の問題はスコアに含まれない場合がある」とするが、その数は示していない） |
+| 試験時間 | 45分（着席時間65分） |
+| 合格ライン | 700 / 1,000点（1〜1,000のスケールドスコアで700以上が合格。70%正解と同義ではない） |
+| 安全ボーダー | 750点以上（推定。公式合格ライン700点＋50点＝満点1,000点の5%分の余裕。公式基準ではなく、スケールドスコアのため正答率への単純換算はできない） |
+| 資格更新条件 | Fundamentals認定は期限なし（失効しないため更新不要） |
+| リテイクポリシー | 初回不合格後は24時間待機。以降の再受験は各回14日待機。同一試験は初回受験日から12か月以内に最大5回まで（5回不合格の場合は初回受験日から12か月後に再受験可）。合格済み試験は認定が失効するまで再受験不可。再受験料は都度支払い（該当する場合） |
+
+出典：https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900、https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience、https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports、https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification、https://learn.microsoft.com/en-us/credentials/support/retake-policy（確認日：2026-12-29）
+
 > [!TIP]
 > **CBT 模擬試験シミュレーター（GitHub Pages）**: ブラウザからそのまま本試験モード・タイムアタックモード（5分/10分/15分）・学習モードを体験できます。  
 > 👉 **[Azure AZ-900 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-900/)**

@@ -1,5 +1,19 @@
 # AWS AIB-C01 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | ベータ試験：全85問（採点・非採点の内訳は公式未公表）。通常版の出題数は公式未公表（試験ガイドに採点・非採点数の記載なし） |
+| 試験時間 | ベータ試験：170分（通常版は試験ガイドに130分と記載） |
+| 合格ライン | 700 / 1,000点（100〜1,000点スケール） |
+| 安全ボーダー | 推定：750点以上（公式合格ライン700点＋50点＝満点1,000点の5%分の余裕を上乗せした目安。公式基準ではなく、換算スコアのため正答率への単純換算はできない） |
+| 資格更新条件 | 有効期間3年。有効期間内に最新版の本試験に合格すると完了日から3年更新 |
+| リテイクポリシー | 不合格後は14暦日の待機期間が必要。受験回数に上限はないが、毎回全額の受験料が必要。合格後は同一試験を2年間再受験できない（新しい試験ガイド・シリーズコードの新版は受験可） |
+
+出典：https://aws.amazon.com/certification/certified-ai-business-strategist、https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html、https://builder.aws.com/content/3IjJYjesVdjaYXPeoR7uR66hzlt/aws-certified-ai-business-strategist-beta-exam-registration-is-open、https://aws.amazon.com/certification/recertification/、https://aws.amazon.com/certification/faqs（確認日：2026-12-29）
+
 > **区分・ステータス（重要）**: 本試験 **AWS Certified AI Business Strategist（AIB-C01）はBusiness区分**の認定で、確認日時点では**ベータ試験**です。ベータ期間中は問題数・試験時間等の形式が標準版と異なる場合があるため、受験前にAWS公式認定ページで最新の形式を確認してください。
 > 公式認定ページ: https://aws.amazon.com/certification/certified-ai-business-strategist
 

@@ -1,5 +1,19 @@
 # PMP 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全180問（採点170問＋非採点10問。非採点はプレテスト問題で得点に影響しない。2026年7月新ECO） |
+| 試験時間 | 240分（4時間、10分休憩2回を含む） |
+| 合格ライン | 公式未公表（満点・合格点・合格率は公表されず、心理測定分析に基づく基準準拠で合否判定。2026年7月新ECOでも公表なし） |
+| 安全ボーダー | 合格ラインが公式未公表のため安全ボーダーは設定しない |
+| 資格更新条件 | 3年ごとの更新サイクルで60 PDU（Professional Development Units）の取得が必要（うち教育PDU最低35、Giving Back上限25） |
+| リテイクポリシー | 1年間の受験資格期間内に最大3回まで受験可能。3回不合格の場合は最後の受験日から1年待って再申請が必要 |
+
+出典：https://www.pmi.org/certifications/project-management-pmp、https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf、https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/ccr-certification-requirements-handbook.pdf（確認日：2026-12-29）
+
 このスタディガイドは、**Project Management Professional (PMP)®**（PMP Certification Exam（PMI））試験に向けた日本語シラバスまとめ＆学習ガイドです。
 模擬問題は演習ハブ『きっぷうりば』に一本化する運用のため、このガイドには問題・模擬試験を含みません。
 👉 **[演習ハブ『きっぷうりば』](https://jtakasuryuji.github.io/test-first-study-hub/)**（対応ページが無い資格はハブトップからどうぞ）

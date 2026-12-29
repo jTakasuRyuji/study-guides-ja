@@ -1,5 +1,19 @@
 # Google Cloud Professional Cloud Architect (PCA) 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全50〜60問（多肢選択式・複数選択式。ケーススタディ2件の問題が20〜30%。採点問題数と非採点問題数の内訳は公式未公表） |
+| 試験時間 | 2時間（120分） |
+| 合格ライン | 公式未公表（満点・合格点は公表されず、合否のみ通知。最低合格基準を満たすかで判定） |
+| 安全ボーダー | 合格ラインが公式未公表のため安全ボーダーは設定しない |
+| 資格更新条件 | 有効期間2年。更新は有効期限の60日前から可能で、標準試験または短縮更新試験（1時間・25問。ただし短縮更新試験は2027年2月1日に終了予定）の合格で試験日から2年延長、またはGoogle Skillsの指定コース／スキルバッジ修了（有効期間の最終1年以内に修了）で1年延長 |
+| リテイクポリシー | Professional試験は2年間に最大4回まで。不合格後は1回目14日、2回目60日、3回目365日の待機期間が必要 |
+
+出典：https://cloud.google.com/learn/certification/cloud-architect/、https://support.google.com/cloud-certification/answer/9438208?hl=en&ref_topic=9750300&visit_id=639329771746148761-4294455913&rd=1、https://support.google.com/cloud-certification/answer/10220719、https://support.google.com/cloud-certification/answer/9907853（確認日：2026-12-29）
+
 > [!TIP]
 > **CBT 模擬試験シミュレーター（GitHub Pages）**: ブラウザからそのまま本試験モード・タイムアタックモード（5分/10分/15分）・学習モードを体験できます。  
 > 👉 **[Google Cloud PCA 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/study-guides-ja/guides/googlecloud-pca/)**

@@ -1,5 +1,19 @@
 # AWS ANS-C01 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全65問（採点50問＋非採点15問） |
+| 試験時間 | 170分 |
+| 合格ライン | 750 / 1,000点（100〜1,000点スケール） |
+| 安全ボーダー | 推定：800点以上（公式合格ライン750点＋50点＝満点1,000点の5%分の余裕を上乗せした目安。公式基準ではなく、換算スコアのため正答率への単純換算はできない） |
+| 資格更新条件 | 有効期間3年。有効期間内に最新版の本試験に合格すると3年更新。ただし本試験は2026-12-31が最終受験日で廃止予定、廃止前に取得した資格は通常の3年間有効で、新規発行は廃止後行われない |
+| リテイクポリシー | 不合格後は14暦日の待機期間が必要。受験回数に上限はないが、毎回全額の受験料が必要。合格後は同一試験を2年間再受験できない（新しい試験ガイド・シリーズコードの新版は受験可） |
+
+出典：https://aws.amazon.com/certification/certified-advanced-networking-specialty、https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html、https://aws.amazon.com/certification/recertification/、https://aws.amazon.com/certification/faqs（確認日：2026-12-29）
+
 > **⚠️ 廃止予定（重要）**: 本試験 **AWS Certified Advanced Networking - Specialty（ANS-C01）は2026年12月31日が受験最終日**で、廃止予定です。廃止前に取得した認定は通常どおり3年間有効ですが、廃止後は新規認定は発行されません。受験を検討する場合は、まずAWS公式認定ページで最新の扱いを確認してください。
 > 公式認定ページ: https://aws.amazon.com/certification/certified-advanced-networking-specialty/
 

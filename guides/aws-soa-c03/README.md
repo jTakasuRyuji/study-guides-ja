@@ -1,5 +1,19 @@
 # AWS SOA-C03 学習ガイド
 
+
+## 試験メトリクス
+
+| 項目 | 内容 |
+|---|---|
+| 出題数 | 全65問（採点50問＋非採点15問） |
+| 試験時間 | 130分 |
+| 合格ライン | 720 / 1,000点（100〜1,000点スケール） |
+| 安全ボーダー | 推定：770点以上（公式合格ライン720点＋50点＝満点1,000点の5%分の余裕を上乗せした目安。公式基準ではなく、換算スコアのため正答率への単純換算はできない） |
+| 資格更新条件 | 有効期間3年。有効期間内に最新版のAWS Certified CloudOps Engineer - Associate、またはAWS Certified DevOps Engineer - Professionalに合格すると3年更新。また、有効期限90日前以内でAWS Skill Builder有料サブスクリプション加入中なら、Skill Builderのメンテナンス活動完了で1年延長できる |
+| リテイクポリシー | 不合格後は14暦日の待機期間が必要。受験回数に上限はないが、毎回全額の受験料が必要。合格後は同一試験を2年間再受験できない（新しい試験ガイド・シリーズコードの新版は受験可） |
+
+出典：https://aws.amazon.com/certification/certified-cloudops-engineer-associate/、https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html、https://aws.amazon.com/certification/recertification/、https://aws.amazon.com/certification/faqs（確認日：2026-12-29）
+
 このスタディガイドは、**AWS Certified CloudOps Engineer - Associate (SOA-C03)** 試験に向けた日本語シラバスまとめ＆学習ガイドです。
 模擬問題は演習ハブ『きっぷうりば』に一本化する運用のため、このガイドには問題・模擬試験を含みません。
 👉 **[演習ハブ『きっぷうりば』](https://jtakasuryuji.github.io/test-first-study-hub/)**（対応ページが無い資格はハブトップからどうぞ）
