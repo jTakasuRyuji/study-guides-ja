@@ -49,6 +49,9 @@ TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
 ### PM線
 - [PMP](https://jtakasuryuji.github.io/study-guides-ja/guides/pmp/)（`guides/pmp/`）
 
+### Claude線
+- [Claude CCAO-F](https://jtakasuryuji.github.io/study-guides-ja/guides/claude-ccao-f/)（`guides/claude-ccao-f/`）
+
 ## フィードバック
 
 問題・解説・シラバスまとめの誤りや改善提案は、GitHub Issue で報告してください。
