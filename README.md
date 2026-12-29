@@ -1,0 +1,47 @@
+# study-guides-ja ― シラバスまとめ＆学習ガイド
+
+資格試験のシラバスまとめと学習ガイドを集めたモノレポです。
+TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
+
+- ポータル: https://jtakasuryuji.github.io/study-guides-ja/
+- 演習ハブ『きっぷうりば』: https://jtakasuryuji.github.io/test-first-study-hub/
+
+## ガイド一覧
+
+### AWS線
+- [AWS SAA-C03](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-saa-c03/)（`guides/aws-saa-c03/`）
+- [AWS CLF-C02](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-clf-c02/)（`guides/aws-clf-c02/`）
+- [AWS AIF-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-aif-c01/)（`guides/aws-aif-c01/`）
+
+### Azure線
+- [Azure AZ-900](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-900/)（`guides/azure-az-900/`）
+- [Azure AZ-104](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-104/)（`guides/azure-az-104/`）
+- [Azure AZ-305](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-305/)（`guides/azure-az-305/`）
+
+### Google Cloud線
+- [Google Cloud CDL](https://jtakasuryuji.github.io/study-guides-ja/guides/googlecloud-cdl/)（`guides/googlecloud-cdl/`）
+- [Google Cloud ACE](https://jtakasuryuji.github.io/study-guides-ja/guides/googlecloud-ace/)（`guides/googlecloud-ace/`）
+- [Google Cloud PCA](https://jtakasuryuji.github.io/study-guides-ja/guides/googlecloud-pca/)（`guides/googlecloud-pca/`）
+
+### FP線
+- [FP3級 学科](https://jtakasuryuji.github.io/study-guides-ja/guides/fp-grade3/)（`guides/fp-grade3/`）
+- [FP2級 学科](https://jtakasuryuji.github.io/study-guides-ja/guides/fp-grade2/)（`guides/fp-grade2/`）
+
+## フィードバック
+
+問題・解説・シラバスまとめの誤りや改善提案は、GitHub Issue で報告してください。
+直接直せる方はプルリクエストも歓迎します。
+GitHub アカウントがない方は、note（TAKASU BOOKS）のコメントや、X（@takasubooks）への返信・メンションでも受け付けます。
+
+## 免責
+
+本リポジトリの内容は独自にまとめた学習用資料であり、各試験の公式情報ではありません。
+試験範囲・出題形式・法令や仕様は変更されることがあります。受験の際は必ず公式情報を確認してください。
+内容の正確性について保証するものではなく、本資料の利用により生じた損害について責任を負いません。
+
+## ライセンス（デュアルライセンス）
+
+- ソースコード（`index.html` / UI / スクリプト / CSS）: [MIT License](LICENSE)
+- 学習ガイド本文・問題・解説・画像等のアセット（`guides/` 等）: © 2026 TAKASU BOOKS. All Rights Reserved.
+  - 誤り修正などのプルリクエストは歓迎します。
+  - 無断転載・再配布・商用利用は不可です。
