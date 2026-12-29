@@ -25,7 +25,7 @@
 
   1. Stephane Maarek 氏の <a href="https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/">Ultimate AWS Certified Solutions Architect Associate SAA-C03 コース</a> や AWS Skill Builder の公式試験対策コース
   2. 下記の推奨リーディングリストに含まれる主要サービスの FAQ
-  3. Tutorials Dojo の <a href="https://tutorialsdojo.com/courses/aws-certified-solutions-architect-associate-practice-exams/">AWS Certified Solutions Architect Associate (SAA-C03) 模擬試験</a>
+  3. Tutorials Dojo の <a href="https://portal.tutorialsdojo.com/courses/aws-certified-solutions-architect-associate-practice-exams/">AWS Certified Solutions Architect Associate (SAA-C03) 模擬試験</a>
   4. <a href="https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/">AWS 公式認定ページおよび公式練習問題集</a>
 
 *備考*:
@@ -284,7 +284,7 @@ S3にアップロードされたデータは、複数のファイルや施設に
 ### S3 の詳細:
 - オブジェクト (通常のファイルまたはディレクトリ) は、キー、値、バージョン ID、メタデータとともに S3 に保存されます。これらには、基本的にオブジェクト自体に対する権限であるアクセス制御リストのトレントやサブリソースも含めることができます。
 - S3 のデータ整合性モデルにより、最初の PUT リクエスト後の新しいオブジェクトへの即時読み取りアクセスが保証されます。これらの新しいオブジェクトは AWS に初めて導入されるため、どこでも更新する必要がないため、すぐに利用できるようになります。
-- S3 のデータ整合性モデルにより、既存のオブジェクトの PUTS および DELETES に対する即時読み取りアクセスも保証されます。<a href="https://aws.amazon.com/fr/about-aws/whats-new/2020/12/ amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/">2020 年 12 月以降</a>。
+- S3 のデータ整合性モデルにより、既存のオブジェクトの PUTS および DELETES に対する即時読み取りアクセスも保証されます。<a href="https://aws.amazon.com/fr/about-aws/whats-new/2020/12/amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/">2020 年 12 月以降</a>。
 - Amazon は、冗長性削減ストレージ クラスを除くすべての S3 ストレージ クラスに対して 99.999999999% (または 11 9 秒) の耐久性を保証します。
 - S3 には次の主な機能が搭載されています。
 
