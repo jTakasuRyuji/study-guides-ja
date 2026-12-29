@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS線 路線図 | study-guides-ja</title>
+<style>
+:root{--yellow:#FEE987;--navy:#1b2a4a;--cream:#fffdf4;--red:#d33}
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:var(--yellow);color:var(--navy)}
+main{max-width:1100px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:1.9rem;margin:.2em 0}.sub{line-height:1.7}
+.level{background:var(--cream);border:3px solid var(--navy);border-radius:14px;padding:18px;margin:22px 0;box-shadow:5px 5px 0 rgba(27,42,74,.35)}
+.level h2{margin:.1em 0 .6em}.note{font-size:.9rem;line-height:1.6}
+.line{display:flex;flex-wrap:wrap;gap:14px;align-items:stretch;margin-top:12px}
+.station{flex:1 1 180px;background:#fff;border:3px solid var(--navy);border-radius:12px;padding:14px;text-decoration:none;color:var(--navy)}
+.station:hover{transform:translateY(-2px)}
+.code{font-weight:800;font-size:1.1rem}.name{font-size:.92rem;line-height:1.5;margin-top:4px}
+.badge{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700;margin-top:8px}
+.arrow{align-self:center;font-weight:800;font-size:1.3rem}
+footer{line-height:1.8;font-size:.92rem}
+a{color:var(--navy)}
+</style>
+</head>
+<body><main>
+<p><a href="../">← study-guides-ja ポータルへ</a></p>
+<h1>AWS線 路線図</h1>
+<p class="sub">AWS認定の階層と、各学習ガイドへの入口です。模擬問題は演習ハブ『きっぷうりば』に一本化しています（対応ページが無い資格はハブトップからどうぞ）。<br>
+👉 <a href="https://jtakasuryuji.github.io/test-first-study-hub/">演習ハブ『きっぷうりば』</a></p>
+
+<section class="level"><h2>Business</h2>
+<p class="note">事業側向け。AI活用を推進する立場のための認定です。</p>
+<div class="line">
+<a class="station" href="../guides/aws-aib-c01/"><div class="code">AIB-C01</div><div class="name">AI Business Strategist</div><span class="badge">ベータ</span></a>
+</div></section>
+
+<section class="level"><h2>Foundational（基礎）</h2>
+<p class="note">クラウドとAIの入口。まずここから切符を買う駅です。</p>
+<div class="line">
+<a class="station" href="../guides/aws-clf-c02/"><div class="code">CLF-C02</div><div class="name">Cloud Practitioner</div></a>
+<a class="station" href="../guides/aws-aif-c01/"><div class="code">AIF-C01</div><div class="name">AI Practitioner</div></a>
+</div></section>
+
+<section class="level"><h2>Associate（中級）</h2>
+<p class="note">実務経験約1年が目安。役割ごとに路線が分かれます。</p>
+<div class="line">
+<a class="station" href="../guides/aws-saa-c03/"><div class="code">SAA-C03</div><div class="name">Solutions Architect</div></a>
+<a class="station" href="../guides/aws-dva-c03/"><div class="code">DVA-C03</div><div class="name">Developer</div></a>
+<a class="station" href="../guides/aws-soa-c03/"><div class="code">SOA-C03</div><div class="name">CloudOps Engineer</div></a>
+<a class="station" href="../guides/aws-dea-c01/"><div class="code">DEA-C01</div><div class="name">Data Engineer</div></a>
+<a class="station" href="../guides/aws-mla-c01/"><div class="code">MLA-C01</div><div class="name">Machine Learning Engineer</div><span class="badge">日本語は2027年1月14日まで</span></a>
+</div></section>
+
+<section class="level"><h2>Professional（上級）</h2>
+<p class="note">実務経験約2年以上が目安。Associateからの乗り換え先です。</p>
+<div class="line">
+<a class="station" href="../guides/aws-sap-c03/"><div class="code">SAP-C03</div><div class="name">Solutions Architect Professional</div></a>
+<a class="station" href="../guides/aws-dop-c02/"><div class="code">DOP-C02</div><div class="name">DevOps Engineer Professional</div></a>
+<a class="station" href="../guides/aws-aip-c01/"><div class="code">AIP-C01</div><div class="name">Generative AI Developer Professional</div></a>
+</div></section>
+
+<section class="level"><h2>Specialty（専門）</h2>
+<p class="note">特定分野の専門認定です。</p>
+<div class="line">
+<a class="station" href="../guides/aws-scs-c03/"><div class="code">SCS-C03</div><div class="name">Security Specialty</div></a>
+<a class="station" href="../guides/aws-ans-c01/"><div class="code">ANS-C01</div><div class="name">Advanced Networking Specialty</div><span class="badge">2026年12月31日廃止予定</span></a>
+</div></section>
+
+<footer>
+<p>※ 本ページは独自にまとめた学習用資料であり、公式情報ではありません。試験の実在・改定・廃止はAWS公式で確認してください。確認日：2026年12月29日。<br>
+出典：<a href="https://docs.aws.amazon.com/aws-certification/latest/examguides/aws-certification-exam-guides.html">AWS Certification Exam Guides</a></p>
+<p>© 2026 TAKASU BOOKS. All Rights Reserved.（本文・画像等）／ ソースコードはMIT License</p>
+</footer>
+</main></body></html>

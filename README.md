@@ -15,6 +15,18 @@ TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
 - [AWS CLF-C02](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-clf-c02/)（`guides/aws-clf-c02/`）
 - [AWS AIF-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-aif-c01/)（`guides/aws-aif-c01/`）
 
+- [AWS AIB-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-aib-c01/)（`guides/aws-aib-c01/`）
+- [AWS DVA-C03](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-dva-c03/)（`guides/aws-dva-c03/`）
+- [AWS SOA-C03](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-soa-c03/)（`guides/aws-soa-c03/`）
+- [AWS DEA-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-dea-c01/)（`guides/aws-dea-c01/`）
+- [AWS MLA-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-mla-c01/)（`guides/aws-mla-c01/`）
+- [AWS SAP-C03](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-sap-c03/)（`guides/aws-sap-c03/`）
+- [AWS DOP-C02](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-dop-c02/)（`guides/aws-dop-c02/`）
+- [AWS AIP-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-aip-c01/)（`guides/aws-aip-c01/`）
+- [AWS SCS-C03](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-scs-c03/)（`guides/aws-scs-c03/`）
+- [AWS ANS-C01](https://jtakasuryuji.github.io/study-guides-ja/guides/aws-ans-c01/)（`guides/aws-ans-c01/`）
+- [AWS線 路線図](https://jtakasuryuji.github.io/study-guides-ja/aws-route-map/)（`aws-route-map/`）
+
 ### Azure線
 - [Azure AZ-900](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-900/)（`guides/azure-az-900/`）
 - [Azure AZ-104](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-104/)（`guides/azure-az-104/`）
