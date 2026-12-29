@@ -6,6 +6,8 @@ TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
 - ポータル: https://jtakasuryuji.github.io/study-guides-ja/
 - 演習ハブ『きっぷうりば』: https://jtakasuryuji.github.io/test-first-study-hub/
 
+> 運用方針：模擬問題は演習ハブ『きっぷうりば』に一本化し、二重管理を排除しています。各ガイドの `practice-exam.html` は、きっぷうりばの対応ページへのリダイレクトです（検索エンジン・旧リンク対策）。
+
 ## ガイド一覧
 
 ### AWS線
