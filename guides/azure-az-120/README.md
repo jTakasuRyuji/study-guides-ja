@@ -1,0 +1,44 @@
+# Azure AZ-120 学習ガイド
+
+このスタディガイドは、**Microsoft Certified: Azure for SAP Workloads Specialty**（Planning and Administering Azure for SAP Workloads）試験に向けた日本語シラバスまとめ＆学習ガイドです。
+模擬問題は演習ハブ『きっぷうりば』に一本化する運用のため、このガイドには問題・模擬試験を含みません。
+👉 **[演習ハブ『きっぷうりば』](https://jtakasuryuji.github.io/test-first-study-hub/)**（対応ページが無い資格はハブトップからどうぞ）
+
+## はじめに (Introduction)
+- **公式シラバス／試験ガイド**: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120
+- **準拠版**: Skills measured as of January 12, 2027（2026年12月29日確認時点で公式ガイドに掲載の次期版）
+- **確認日**: 2026年12月29日
+- **合格スコア**: 700 / 1,000（Microsoft認定試験）
+- **対象者**: Azure上のSAPランドスケープを設計・管理するアーキテクト／エンジニア向け。SAP HANA、SAP Business Suite、NetWeaverの知識と、仮想化・クラウドインフラ・HA・バックアップ・DR・ネットワークの経験が前提。Azure Administrator Associate取得が強く推奨。
+
+## 目次
+1. 分野 1: SAPワークロードのAzureへの移行 (25–30%)
+2. 分野 2: SAPワークロードをサポートするインフラストラクチャの設計と実装 (25–30%)
+3. 分野 3: 高可用性と災害復旧（HADR）の設計と実装 (20–25%)
+4. 分野 4: Azure上のSAPワークロードの保守 (20–25%)
+
+## 分野 1: SAPワークロードのAzureへの移行 (25–30%)
+- ターゲットインフラ要件：サイジング見積もり、サポート対象シナリオ、コンピューティング／ストレージ／ネットワーク要件、サブスクリプションとクォータ制約、ライセンス、コスト、サポートプラン、移行方式（lift and shift等）とツール選定
+- SAP用Azure環境の設計と実装：認可とアクセス制御、Azure Policyによるガバナンスとコンプライアンス、認証（SAP SaaS含む）、管理階層、SAP用ランディングゾーン
+- RISE with SAPとの統合：ネットワーク設計・実装、コンピューティング／ネットワーク／ストレージサービス、データ管理（アーカイブ等）、ID・セキュリティサービス
+
+## 分野 2: SAPワークロードをサポートするインフラストラクチャの設計と実装 (25–30%)
+- コンピューティング：SAP認定VM選定、SAP用VM拡張機能、Marketplaceイメージ、カスタムイメージ、IaC（Bicep／ARM）、SAP Deployment Automation Framework、Azure Center for SAP solutions
+- ネットワーク：VNet／サブネット、高速ネットワーク、近接配置グループ、レイテンシ要件、フロー制御、セキュリティ、サービス／プライベートエンドポイント、Azure DNS、ExpressRoute
+- ストレージ：種類選定、ディスクストライピング、セキュリティ、データ保護、キャッシュ、Write Accelerator、暗号化、Azure NetApp Files／Azure Files
+
+## 分野 3: 高可用性と災害復旧（HADR）の設計と実装 (20–25%)
+- 高可用性：SLA考慮、可用性セット／ゾーン、負荷分散、HANA／SCSクラスタリング、SQLクラスタリング、PacemakerとSTONITH、Azureフェンスエージェント／SBD、ストレージレベルレプリケーション、再起動構成
+- 災害復旧：Azure Site Recovery戦略、リージョン考慮、ネットワーク構成、SLAを満たすバックアップ戦略、スナップショット／バックアップのポリシーと検証、復元、DRテスト
+
+## 分野 4: Azure上のSAPワークロードの保守 (20–25%)
+- パフォーマンスとコストの最適化：Azure Advisor、ネットワーク性能分析、Savings Plans／Reserved Instances、VMリサイズ、ストレージコスト、データアーカイブ、アプリサーバー／DB最適化
+- 監視と保守：Azure Monitor（VM／HA／ストレージ／ネットワーク）、Network Watcher、Azure Monitor for SAP solutions、Azure Backup、Azure Center for SAP solutionsによる起動・停止と仮想インスタンス管理、SAP LaMaコネクタ
+
+## 免責
+
+本ガイドは公式シラバス／試験ガイドに基づく独自のまとめであり、公式情報ではありません。
+試験範囲・出題形式・サービス仕様は変更されることがあります。受験の際は必ず公式情報を確認してください。
+内容の正確性について保証するものではなく、本資料の利用により生じた損害について責任を負いません。
+
+出典: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120（2026年12月29日確認）

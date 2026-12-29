@@ -19,6 +19,11 @@ TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
 - [Azure AZ-900](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-900/)（`guides/azure-az-900/`）
 - [Azure AZ-104](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-104/)（`guides/azure-az-104/`）
 - [Azure AZ-305](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-305/)（`guides/azure-az-305/`）
+- [Azure AZ-700](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-700/)（`guides/azure-az-700/`）
+- [Azure AZ-140](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-140/)（`guides/azure-az-140/`）
+- [Azure AZ-120](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-120/)（`guides/azure-az-120/`）
+- [Azure AZ-802](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-802/)（`guides/azure-az-802/`）
+- [Azure AZ-401](https://jtakasuryuji.github.io/study-guides-ja/guides/azure-az-401/)（`guides/azure-az-401/`）
 
 ### Google Cloud線
 - [Google Cloud CDL](https://jtakasuryuji.github.io/study-guides-ja/guides/googlecloud-cdl/)（`guides/googlecloud-cdl/`）
@@ -28,6 +33,9 @@ TAKASU BOOKS の演習ハブ『きっぷうりば』と連動しています。
 ### FP線
 - [FP3級 学科](https://jtakasuryuji.github.io/study-guides-ja/guides/fp-grade3/)（`guides/fp-grade3/`）
 - [FP2級 学科](https://jtakasuryuji.github.io/study-guides-ja/guides/fp-grade2/)（`guides/fp-grade2/`）
+
+### PM線
+- [PMP](https://jtakasuryuji.github.io/study-guides-ja/guides/pmp/)（`guides/pmp/`）
 
 ## フィードバック
 

@@ -1,0 +1,54 @@
+# Azure AZ-401 学習ガイド
+
+このスタディガイドは、**Microsoft Certified: Agentic DevOps Engineer Expert**（Designing and Implementing Microsoft Agentic DevOps Solutions）試験に向けた日本語シラバスまとめ＆学習ガイドです。
+模擬問題は演習ハブ『きっぷうりば』に一本化する運用のため、このガイドには問題・模擬試験を含みません。
+👉 **[演習ハブ『きっぷうりば』](https://jtakasuryuji.github.io/test-first-study-hub/)**（対応ページが無い資格はハブトップからどうぞ）
+
+## はじめに (Introduction)
+- **公式シラバス／試験ガイド**: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401
+- **準拠版**: 公式スタディガイド掲載のSkills measured（2026年12月29日確認。2026年10月にbeta開始、2026年12月に一般提供予定と発表。資格取得にはGH-300またはAZ-104も必要と発表されている）
+- **確認日**: 2026年12月29日
+- **合格スコア**: 700 / 1,000（Microsoft認定試験）
+- **対象者**: AI支援ツール（GitHub Copilot等）を統合して継続的デリバリーを実現するDevOpsエンジニア向け。YAML、KQL、Bicepの実務経験と、Azure DevOps／GitHub双方の実装経験が前提。旧AZ-400（2027年2月1日廃止予定）の後継。
+
+## 目次
+1. 分野 1: プロセスとコミュニケーションの設計と実装 (15–20%)
+2. 分野 2: ソースコントロール戦略の設計と実装 (10–15%)
+3. 分野 3: ビルドとリリースパイプラインの設計と実装 (35–40%)
+4. 分野 4: セキュリティとコンプライアンス計画の設計と実装 (15–20%)
+5. 分野 5: インストゥルメンテーション戦略の実装 (15–20%)
+
+## 分野 1: プロセスとコミュニケーションの設計と実装 (15–20%)
+- トレーサビリティと作業フロー：計画・ビルド・デプロイ・運用の構造、フィードバックサイクル、Azure Boardsによる追跡、リポジトリ／バグ／品質のトレーサビリティ
+- DevOpsの成功指標：ビジネスKPIの指標化、AI支援ツールによるクエリ実装
+- コラボレーションとコミュニケーション：AI支援によるドキュメント作成、エージェント開発の要件と制約（agents／skills／loops）、MCPサーバー構成（Azure DevOps／GitHub）、Webhook／MCP／skillsによる統合、Azure BoardsとGitHubの連携
+
+## 分野 2: ソースコントロール戦略の設計と実装 (10–15%)
+- ブランチ戦略：トランクベース、機能ブランチ、リリースブランチ、Git Worktree、Git flow、GitHub flow、PRワークフローとブランチポリシー／保護ルール、Copilot向け設定
+- リポジトリ管理：アクセス許可、タグ、トレーサビリティ（コード品質／カバレッジ／ディープリンク）、Gitフック、Azure DevOpsからGitHubへの移行、Gitコマンドによるデータ復旧・削除
+
+## 分野 3: ビルドとリリースパイプラインの設計と実装 (35–40%)
+- パッケージ管理：Azure Artifacts／GitHub Packages、フィードとビュー、依存関係バージョニング（SemVer／CalVer）、パイプライン成果物のバージョニング
+- テスト戦略：品質・リリースゲート、CopilotとMCPによるゲート実装、単体／統合／負荷テスト、パイプライン内テストと結果文書化、コードカバレッジ分析
+- Azure DevOps Pipelines／GitHub Actions：ソリューション選定、エージェント／ランナー基盤、Azure PipelinesとGitHubリポジトリの統合、CopilotによるYAML開発、トリガー規則、並列・マルチステージパイプライン、再利用要素（YAMLテンプレート等）、環境チェックと承認、GitHub Agentic Workflows
+- デプロイメント：ブルーグリーン、カナリア、リング、段階的公開、フィーチャーフラグ、A/Bテスト、依存関係の順序、ダウンタイム最小化（スロットスワップ等）、ホットフィックス、回復性、コンテナー／バイナリ／スクリプト／DBタスク
+- IaC：IaCと構成管理の戦略、アプリインフラの構成管理
+- パイプライン保守：健全性監視（失敗率／所要時間／不安定テスト）、コスト・時間・性能・信頼性の最適化、成果物保持戦略
+
+## 分野 4: セキュリティとコンプライアンス計画の設計と実装 (15–20%)
+- 認証と認可：EntraサービスプリンシパルとマネージドIDの使い分け、GitHub認証（GitHub Apps／GITHUB_TOKEN／PAT）、シークレットレス認証、サービス接続とPAT、アクセス許可とアクセスレベル、プロジェクト構成
+- 機密情報管理：Key Vault統合、シークレット／キー／証明書、セキュアファイルとGitHub Secrets、漏えい防止設計
+- セキュリティとコンプライアンススキャンの自動化：スキャン戦略、GitHub Advanced Security（依存関係／コード／シークレットスキャン）、Defender for Cloud DevOps Security連携
+
+## 分野 5: インストゥルメンテーション戦略の実装 (15–20%)
+- プラットフォーム監視：ダッシュボード（フロー／サイクルタイム／復旧時間／リードタイム）、Azure Monitor／Log Analytics統合、GitHub Insights、アラート構成
+- AIエージェントによるワークロード監視：Azure Copilot Observability Agent、Azure SRE Agentの展開・構成・調査
+- AIエージェントによる指標分析：インフラ性能指標、アプリテレメトリ、Application Insightsによる分散トレーシング、Copilotエージェントログ、KQLによる自然言語クエリ
+
+## 免責
+
+本ガイドは公式シラバス／試験ガイドに基づく独自のまとめであり、公式情報ではありません。
+試験範囲・出題形式・サービス仕様は変更されることがあります。受験の際は必ず公式情報を確認してください。
+内容の正確性について保証するものではなく、本資料の利用により生じた損害について責任を負いません。
+
+出典: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401（2026年12月29日確認）
